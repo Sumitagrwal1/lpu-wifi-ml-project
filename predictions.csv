@@ -1,0 +1,12 @@
+2. your role at lpu,3. what is your year of study?,4. department / school / office,5. do you use lpu wi-fi regularly?,6. which wi-fi network do you connect to?,7. wifi_speed,8. at what time do you experience the worst wi-fi performance?,9. how often do you connect to lpu wi-fi?,10. what do you use wi-fi for the most?,11. how often do you face frequent disconnections?,12. location,"13. during peak hours, how does wi-fi performance feel?",14. have you faced wi-fi issues during online exams/assignments?,15. which issue bothers you the most?,"16. if wi-fi is down, what do you usually do?","18. if lpu wi-fi were an internet plan, what would you call it?",19. do you feel wi-fi facilities are improving over time?,"20. if given a choice, what improvement should be top priority?",true_label,pred_label
+2,3,14,0,3,1,3,3,4,1,4,2,1,4,2,1,1,0,3,2
+2,4,10,1,2,4,0,2,0,2,0,0,2,2,3,3,3,2,4,1
+3,7,8,0,1,3,0,2,0,2,3,0,2,0,3,2,2,0,1,1
+2,4,15,1,2,1,3,2,1,2,2,2,0,2,0,0,1,0,0,3
+2,7,15,1,2,3,0,0,2,2,3,0,2,2,3,2,2,0,1,1
+2,5,0,0,2,4,0,3,2,3,3,3,1,0,2,2,2,1,2,1
+2,3,5,1,2,4,0,2,2,2,3,3,0,0,3,2,2,1,2,1
+2,4,16,1,1,1,0,0,2,3,2,0,1,4,3,1,0,0,3,3
+2,4,1,1,2,3,2,0,2,3,0,0,1,1,2,2,2,3,1,1
+2,4,4,1,1,3,1,2,0,2,2,0,1,4,2,0,1,2,1,1
+0,7,6,1,1,3,1,0,0,2,0,0,2,1,3,2,2,3,1,1
